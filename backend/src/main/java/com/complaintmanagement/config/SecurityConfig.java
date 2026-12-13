@@ -1,4 +1,4 @@
-package com.complaintmanagement.config;
+﻿package com.complaintmanagement.config;
 
 import com.complaintmanagement.security.JwtAuthenticationFilter;
 import org.springframework.context.annotation.Bean;
@@ -30,6 +30,7 @@ public class SecurityConfig {
                 .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(a -> a
                         .requestMatchers(
+                                "/",
                                 "/api/auth/**",
                                 "/error",
                                 "/swagger-ui/**",
