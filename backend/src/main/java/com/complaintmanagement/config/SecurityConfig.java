@@ -1,4 +1,4 @@
-﻿package com.complaintmanagement.config;
+package com.complaintmanagement.config;
 
 import com.complaintmanagement.security.JwtAuthenticationFilter;
 import org.springframework.context.annotation.Bean;
